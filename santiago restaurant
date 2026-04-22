@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santiago Restaurant - Filipino Desserts</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #fff9e6; color: #5d4037; text-align: center; padding: 20px; }
+        .card { background: white; border-radius: 15px; padding: 20px; margin: 10px auto; max-width: 400px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border-left: 10px solid #ffcc00; }
+        h1 { color: #ff8f00; }
+        .price { font-weight: bold; color: #d84315; font-size: 1.2em; }
+        .order-btn { background-color: #25d366; color: white; padding: 15px 30px; text-decoration: none; border-radius: 25px; display: inline-block; margin-top: 20px; font-weight: bold; }
+        .gcash-info { background: #e3f2fd; padding: 10px; border-radius: 10px; margin-top: 20px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+
+    <h1>SANTIAGO RESTAURANT</h1>
+    <p>Premium Filipino Desserts</p>
+
+    <div class="card">
+        <h3>Mango Float</h3>
+        <p class="price">120 PHP</p>
+    </div>
+
+    <div class="card">
+        <h3>Leche Flan</h3>
+        <p class="price">100 PHP</p>
+    </div>
+
+    <div class="card" style="border-left-color: #ff8f00;">
+        <h3>The Sweet Duo Bundle</h3>
+        <p>1 Mango Float + 1 Leche Flan</p>
+        <p class="price">209 PHP</p>
+    </div>
+
+    <div class="gcash-info">
+        <strong>Payment Method: GCash</strong><br>
+        Number: 09659669610<br>
+        <em>Delivery: 5 PHP per KM (Cash on Delivery)</em>
+    </div>
+
+    <a href="https://wa.me! I would like to order from Santiago Restaurant. Please ask for my Name, Address, and total price with delivery." class="order-btn">
+        ORDER VIA WHATSAPP
+    </a>
+
+</body>
+</html>
